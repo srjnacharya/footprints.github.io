@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.php
+
+RewriteEngine On
+RewriteRule ^(index|about|documentary|presenter|contact)\.html$ $1.php [R=301,L,NC]
